@@ -1,4 +1,4 @@
-# Saanjh clothing store — website
+# Saroj Awadh — Men's & Kids Fashion — website
 
 A single-page static website: one `index.html` with its pictures in `images/`.
 No build step, no server. Forms open WhatsApp with the visitor's details filled in.
@@ -7,7 +7,8 @@ No build step, no server. Forms open WhatsApp with the visitor's details filled 
 
 - **WhatsApp number:** at the bottom of `index.html`, `const WHATSAPP = '91…'` (country code + number, digits only).
 - **Phone, address, text:** edit them directly in `index.html`.
-- **Pictures:** put real photos in `images/` and change the `src` of the `<img>` tags.
+- **Pictures:** `images/store-*.jpg` are photos of the shop; `images/cat-*.jpg` are close-ups cut from them, used for categories and products. To use other photos, put them in `images/` and change the `src` of the `<img>` tags.
+- **Prices:** products show "Fair price · ask on WhatsApp". Put real prices in the `<p class="price">` lines if you want them shown.
 
 ## See it on your computer
 
