@@ -28,3 +28,18 @@ Open `index.html` in a browser, or run `npx serve .` in this folder.
 
 All links and pictures use relative paths, so the site also works on a custom domain
 (Settings → Pages → Custom domain).
+
+## Cinematic design
+
+A second, dark design lives in `cinematic/index.html`. It uses the same photos from
+`images/`, the same products and the same WhatsApp messages. Once the site is published
+it opens at `https://<your-username>.github.io/clothing-website/cinematic/`.
+
+- Change the phone numbers, WhatsApp number and map link in the block at the top of
+  the `<script>` near the end of the file (`PHONE`, `PHONE_2`, `WHATSAPP`, `MAP_LINK`).
+- The hero cycles through three photos (`hero-inside.jpg`, `hero-rack.jpg`,
+  `store-front.jpg`). To use other photos, change the three `<img>` lines inside
+  `<div class="scene">`.
+- To make the cinematic design the main page, swap the two files: move the old
+  `index.html` into a folder and copy `cinematic/index.html` to the root, then change
+  every `../images/` to `images/` in it.
